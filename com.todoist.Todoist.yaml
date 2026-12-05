@@ -39,6 +39,7 @@ modules:
           type: snapcraft
           name: todoist
           channel: stable
+          is-main-source: true
       - type: script
         dest-filename: apply_extra
         commands:
