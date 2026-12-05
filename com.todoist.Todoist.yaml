@@ -32,9 +32,9 @@ modules:
     sources:
       - type: extra-data
         filename: todoist.snap
-        url: https://api.snapcraft.io/api/v1/snaps/download/pP800io06HKwwkUmX8gDG1pFCfsinLHY_1366.snap
-        sha256: 58342b959f3a7cba0cae34ceab7ac7dc4fafab7cdcbf202019dc929a7a119ae2
-        size: 115863552
+        url: https://api.snapcraft.io/api/v1/snaps/download/pP800io06HKwwkUmX8gDG1pFCfsinLHY_1368.snap
+        sha256: 82801f0368e84c24e7b3c876e8be0f3eff23da228acb4b312ad5878eeda7a722
+        size: 114466816
         x-checker-data:
           type: snapcraft
           name: todoist
